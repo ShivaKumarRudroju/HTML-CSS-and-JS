@@ -4,19 +4,26 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f8f7f3" />
-    <title>Unlock your course | TagDara</title>
+    <title>Unlock your course | Tagdaraho</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
     <script src="app.js" defer></script>
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="#" aria-label="TagDara home">
-        <img class="brand-logo" src="https://cdn.shopify.com/s/files/1/0883/0874/4471/files/tr-logo.png?v=1791357926" alt="TagDara — Tagda Raho" />
+      <a class="brand" href="#" aria-label="Tagdaraho home">
+        <img
+          class="brand-logo"
+          src="https://cdn.shopify.com/s/files/1/0883/0874/4471/files/tr-logo.png?v=1791357926"
+          alt="Tagdaraho — Tagda Raho"
+        />
       </a>
-      <a class="help-link" href="mailto:support@tagdara.com">
+      <a class="help-link" href="mailto:support@Tagdaraho.com">
         <span class="help-icon" aria-hidden="true">?</span>
         Need help?
       </a>
@@ -24,12 +31,31 @@
 
     <main class="page-shell">
       <section class="intro">
-        <div class="eyebrow"><span class="eyebrow-dot"></span> A little something extra for you</div>
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span> A little something extra for you
+        </div>
         <h1>Your purchase.<br /><span>Your next big thing.</span></h1>
-        <p class="intro-copy">Bought a Tagdaraho product from a store? Share your bill and get instant access to a course made just for you.</p>
+        <p class="intro-copy">
+          Bought a Tagdarahoho product from a store? Share your bill and get
+          instant access to a course made just for you.
+        </p>
         <div class="trust-row">
           <span class="trust-icon" aria-hidden="true">
-            <svg viewBox="0 0 20 20" fill="none"><path d="M10 2.5 4 5v4.3c0 3.8 2.6 6.7 6 8.2 3.4-1.5 6-4.4 6-8.2V5l-6-2.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="m7.5 9.8 1.7 1.7 3.5-3.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg viewBox="0 0 20 20" fill="none">
+              <path
+                d="M10 2.5 4 5v4.3c0 3.8 2.6 6.7 6 8.2 3.4-1.5 6-4.4 6-8.2V5l-6-2.5Z"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linejoin="round"
+              />
+              <path
+                d="m7.5 9.8 1.7 1.7 3.5-3.7"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
           </span>
           <span>Secure claim&nbsp; · &nbsp;Takes less than 90 seconds</span>
         </div>
@@ -42,7 +68,16 @@
             <span class="step-title" id="step-title">Your details</span>
           </div>
           <span class="step-illustration" aria-hidden="true">
-            <svg viewBox="0 0 48 48" fill="none"><rect x="7" y="8" width="34" height="32" rx="10" fill="#F2F1E9"/><circle cx="24" cy="21" r="6" stroke="#286B55" stroke-width="2"/><path d="M14.5 35c1.7-5 5-7.5 9.5-7.5s7.8 2.5 9.5 7.5" stroke="#286B55" stroke-width="2" stroke-linecap="round"/></svg>
+            <svg viewBox="0 0 48 48" fill="none">
+              <rect x="7" y="8" width="34" height="32" rx="10" fill="#F2F1E9" />
+              <circle cx="24" cy="21" r="6" stroke="#286B55" stroke-width="2" />
+              <path
+                d="M14.5 35c1.7-5 5-7.5 9.5-7.5s7.8 2.5 9.5 7.5"
+                stroke="#286B55"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
           </span>
         </div>
         <div class="progress-track" aria-label="Progress">
@@ -51,80 +86,185 @@
 
         <div class="step-panel active" id="step-1">
           <h2>Let’s get to know you</h2>
-          <p class="panel-copy">We’ll use these details to send your course access.</p>
+          <p class="panel-copy">
+            We’ll use these details to send your course access.
+          </p>
           <form id="details-form" novalidate>
             <label class="field-label" for="full-name">Full name</label>
-            <input id="full-name" name="name" type="text" autocomplete="name" placeholder="e.g. Aanya Sharma" required />
+            <input
+              id="full-name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              placeholder="e.g. Aanya Sharma"
+              required
+            />
             <div class="field-error" id="name-error" aria-live="polite"></div>
 
             <label class="field-label" for="phone">Mobile number</label>
             <div class="phone-field">
               <span class="country-code">+91</span>
               <span class="phone-divider" aria-hidden="true"></span>
-              <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="10" placeholder="10-digit mobile number" required />
+              <input
+                id="phone"
+                name="phone"
+                type="tel"
+                inputmode="numeric"
+                autocomplete="tel-national"
+                maxlength="10"
+                placeholder="10-digit mobile number"
+                required
+              />
             </div>
             <div class="field-error" id="phone-error" aria-live="polite"></div>
 
             <label class="field-label" for="email">Email address</label>
-            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              placeholder="you@example.com"
+              required
+            />
             <div class="field-error" id="email-error" aria-live="polite"></div>
 
             <label class="consent-row" for="marketing-consent">
               <input id="marketing-consent" type="checkbox" />
               <span class="custom-checkbox" aria-hidden="true"></span>
-              <span>I agree to receive updates and marketing communication from Tagdaraho.</span>
+              <span
+                >I agree to receive updates and marketing communication from
+                Tagdarahoho.</span
+              >
             </label>
 
-            <button class="primary-button" type="submit">Continue to bill upload <span aria-hidden="true">→</span></button>
+            <button class="primary-button" type="submit">
+              Continue to bill upload <span aria-hidden="true">→</span>
+            </button>
           </form>
-          <p class="privacy-note"><span aria-hidden="true">⌑</span> Your details are only used to unlock your course.</p>
+          <p class="privacy-note">
+            <span aria-hidden="true">⌑</span> Your details are only used to
+            unlock your course.
+          </p>
         </div>
 
         <div class="step-panel" id="step-2" hidden>
           <h2>Upload your purchase bill</h2>
-          <p class="panel-copy">Make sure the store name, items and date are visible.</p>
+          <p class="panel-copy">
+            Make sure the store name, items and date are visible.
+          </p>
           <div class="upload-options" id="upload-options">
             <label class="upload-tile" for="bill-file">
               <span class="upload-icon camera-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7h2l1.2-2h6.6l1.2 2h2A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5v-9Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12.5" r="3.2" stroke="currentColor" stroke-width="1.7"/></svg>
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M4 8.5A1.5 1.5 0 0 1 5.5 7h2l1.2-2h6.6l1.2 2h2A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5v-9Z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12.5"
+                    r="3.2"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                  />
+                </svg>
               </span>
               <strong>Take a photo</strong>
               <span>Use your camera</span>
-              <input id="camera-file" type="file" accept="image/*" capture="environment" hidden />
+              <input
+                id="camera-file"
+                type="file"
+                accept="image/*"
+                capture="environment"
+                hidden
+              />
             </label>
             <label class="upload-tile" for="bill-file">
               <span class="upload-icon file-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M7 3.8h6.5L19 9.3v10.9H7a2 2 0 0 1-2-2v-12a2.4 2.4 0 0 1 2-2.4Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M13 4v5.5h5.5M8.5 14h7M8.5 17h7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M7 3.8h6.5L19 9.3v10.9H7a2 2 0 0 1-2-2v-12a2.4 2.4 0 0 1 2-2.4Z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M13 4v5.5h5.5M8.5 14h7M8.5 17h7"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                  />
+                </svg>
               </span>
               <strong>Upload a file</strong>
               <span>JPG, PNG or PDF · max 10 MB</span>
-              <input id="bill-file" type="file" accept="image/jpeg,image/png,application/pdf" hidden />
+              <input
+                id="bill-file"
+                type="file"
+                accept="image/jpeg,image/png,application/pdf"
+                hidden
+              />
             </label>
           </div>
           <div class="upload-error" id="upload-error" role="alert"></div>
           <div class="file-preview" id="file-preview" hidden>
-            <div class="preview-thumb" id="preview-thumb"><span class="file-badge">BILL</span></div>
+            <div class="preview-thumb" id="preview-thumb">
+              <span class="file-badge">BILL</span>
+            </div>
             <div class="preview-details">
               <strong id="file-name">receipt.jpg</strong>
               <span id="file-size">0 KB</span>
             </div>
-            <button class="icon-button remove-file" id="remove-file" type="button" aria-label="Remove bill">×</button>
+            <button
+              class="icon-button remove-file"
+              id="remove-file"
+              type="button"
+              aria-label="Remove bill"
+            >
+              ×
+            </button>
           </div>
-          <div class="photo-tip"><span class="tip-sparkle" aria-hidden="true">✦</span><span><strong>Photo tip</strong> Place your bill on a flat surface in good light. Keep all four corners in frame.</span></div>
+          <div class="photo-tip">
+            <span class="tip-sparkle" aria-hidden="true">✦</span
+            ><span
+              ><strong>Photo tip</strong> Place your bill on a flat surface in
+              good light. Keep all four corners in frame.</span
+            >
+          </div>
           <div class="button-row">
-            <button class="text-button" type="button" data-back="1">← Back</button>
-            <button class="primary-button" id="read-bill" type="button" disabled>Read my bill <span aria-hidden="true">→</span></button>
+            <button class="text-button" type="button" data-back="1">
+              ← Back
+            </button>
+            <button
+              class="primary-button"
+              id="read-bill"
+              type="button"
+              disabled
+            >
+              Read my bill <span aria-hidden="true">→</span>
+            </button>
           </div>
         </div>
 
         <div class="step-panel" id="step-3" hidden>
           <h2 id="confirmation-heading">We found your product!</h2>
-          <p class="panel-copy" id="confirmation-copy">Take a moment to check the details from your bill.</p>
+          <p class="panel-copy" id="confirmation-copy">
+            Take a moment to check the details from your bill.
+          </p>
           <div class="receipt-summary">
-            <div class="receipt-topline"><span>STORE RECEIPT</span><span id="receipt-date">—</span></div>
-            <div class="receipt-store" id="receipt-merchant">Local retailer</div>
+            <div class="receipt-topline">
+              <span>STORE RECEIPT</span><span id="receipt-date">—</span>
+            </div>
+            <div class="receipt-store" id="receipt-merchant">
+              Local retailer
+            </div>
             <div class="receipt-items" id="receipt-items"></div>
-            <div class="receipt-total"><span>Bill total</span><strong id="receipt-total">—</strong></div>
+            <div class="receipt-total">
+              <span>Bill total</span><strong id="receipt-total">—</strong>
+            </div>
           </div>
           <div class="course-match" id="course-match">
             <div class="course-check" aria-hidden="true">✓</div>
@@ -137,7 +277,10 @@
           </div>
           <div class="no-match" id="no-match" hidden>
             <span class="no-match-icon" aria-hidden="true">!</span>
-            <div><strong>We couldn’t find a TagDara product.</strong><p>Try a clearer photo or contact our support team.</p></div>
+            <div>
+              <strong>We couldn’t find a Tagdaraho product.</strong>
+              <p>Try a clearer photo or contact our support team.</p>
+            </div>
           </div>
           <label class="confirm-row" id="confirm-row" for="bought-confirmation">
             <input id="bought-confirmation" type="checkbox" />
@@ -145,34 +288,74 @@
             <span>Yes, I bought this product and the details look right.</span>
           </label>
           <div class="button-row">
-            <button class="text-button" type="button" data-back="2">← Try another bill</button>
-            <button class="primary-button" id="unlock-course" type="button" disabled>Unlock my course <span aria-hidden="true">→</span></button>
+            <button class="text-button" type="button" data-back="2">
+              ← Try another bill
+            </button>
+            <button
+              class="primary-button"
+              id="unlock-course"
+              type="button"
+              disabled
+            >
+              Unlock my course <span aria-hidden="true">→</span>
+            </button>
           </div>
-          <a class="support-link" href="mailto:support@tagdara.com">Need help? Contact support</a>
+          <a class="support-link" href="mailto:support@Tagdaraho.com"
+            >Need help? Contact support</a
+          >
         </div>
 
         <div class="step-panel success-panel" id="step-4" hidden>
           <div class="success-art" aria-hidden="true">
-            <span class="success-orbit orbit-one"></span><span class="success-orbit orbit-two"></span>
-            <span class="success-circle"><svg viewBox="0 0 42 42" fill="none"><path d="m11 21.5 6.5 6.5L31 14" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <span class="confetti confetti-one">✦</span><span class="confetti confetti-two">✳</span><span class="confetti confetti-three">✦</span>
+            <span class="success-orbit orbit-one"></span
+            ><span class="success-orbit orbit-two"></span>
+            <span class="success-circle"
+              ><svg viewBox="0 0 42 42" fill="none">
+                <path
+                  d="m11 21.5 6.5 6.5L31 14"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                /></svg
+            ></span>
+            <span class="confetti confetti-one">✦</span
+            ><span class="confetti confetti-two">✳</span
+            ><span class="confetti confetti-three">✦</span>
           </div>
           <div class="success-kicker">YOU’RE ALL SET</div>
           <h2>Let the learning begin.</h2>
-          <p class="success-copy">Your course access is on its way to <strong id="success-phone">your phone</strong> and email. Log in to TagMango to start learning.</p>
+          <p class="success-copy">
+            Your course access is on its way to
+            <strong id="success-phone">your phone</strong> and email. Log in to
+            TagMango to start learning.
+          </p>
           <div class="success-course">
             <span class="success-course-icon" aria-hidden="true">▶</span>
-            <span><small>YOUR COURSE</small><strong id="success-course-name">Fitness Foundations</strong></span>
+            <span
+              ><small>YOUR COURSE</small
+              ><strong id="success-course-name"
+                >Fitness Foundations</strong
+              ></span
+            >
             <span class="success-check" aria-label="Unlocked">✓</span>
           </div>
-          <a class="primary-button tagmango-button" href="https://tagmango.com" target="_blank" rel="noopener noreferrer">Go to TagMango <span aria-hidden="true">↗</span></a>
-          <button class="text-button start-over" id="start-over" type="button">Start a new claim</button>
+          <a
+            class="primary-button tagmango-button"
+            href="https://tagmango.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Go to TagMango <span aria-hidden="true">↗</span></a
+          >
+          <button class="text-button start-over" id="start-over" type="button">
+            Start a new claim
+          </button>
         </div>
       </section>
 
       <footer class="page-footer">
         <span>Made for curious minds <span class="footer-heart">♥</span></span>
-        <span>© 2026 Tagdaraho</span>
+        <span>© 2026 Tagdarahoho</span>
       </footer>
     </main>
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
